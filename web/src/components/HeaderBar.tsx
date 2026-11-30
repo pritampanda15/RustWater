@@ -1,6 +1,7 @@
 import React from 'react';
 import {
   Activity,
+  ArrowLeft,
   BookOpen,
   Droplets,
   Flame,
@@ -10,6 +11,7 @@ import {
   Sparkles,
 } from 'lucide-react';
 import type { RunSummary } from '../types';
+import { IS_STATIC_DEMO } from '../api';
 
 interface HeaderBarProps {
   summary: RunSummary | null;
@@ -30,6 +32,16 @@ export const HeaderBar: React.FC<HeaderBarProps> = ({
     <header className="flex h-14 shrink-0 items-center justify-between border-b border-slate-800/90 bg-[#0a0f1d] px-4">
       {/* Brand + System */}
       <div className="flex items-center gap-3 min-w-0">
+        {IS_STATIC_DEMO && (
+          <a
+            href="../"
+            title="Back to RustWater documentation & landing page"
+            className="flex items-center gap-1 rounded-lg border border-slate-700/80 bg-slate-900 px-2 py-1 text-[11px] font-medium text-slate-300 transition hover:border-cyan-500/50 hover:text-cyan-200"
+          >
+            <ArrowLeft className="h-3 w-3" />
+            Docs
+          </a>
+        )}
         <div className="flex h-8 w-8 shrink-0 items-center justify-center rounded-lg bg-gradient-to-br from-cyan-500 to-blue-600 shadow-lg shadow-cyan-500/20">
           <Droplets className="h-4.5 w-4.5 text-white" />
         </div>

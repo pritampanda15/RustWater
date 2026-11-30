@@ -1,0 +1,61 @@
+name: Deploy RustWater GitHub Pages
+
+on:
+  push:
+    branches: ["main"]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: "pages"
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Bun
+        uses: oven-sh/setup-bun@v2
+
+      - name: Install web dependencies
+        working-directory: web
+        run: bun install --frozen-lockfile
+
+      - name: Stage docs landing page
+        run: |
+          mkdir -p _site/app
+          cp -r docs/* _site/
+          touch _site/.nojekyll
+
+      - name: Build interactive 3D workbench (static demo mode)
+        working-directory: web
+        env:
+          VITE_STATIC_DEMO: "true"
+          VITE_BASE: "/RustWater/app/"
+          VITE_OUT_DIR: "../_site/app"
+        run: |
+          bun run build
+          cp demo-data/demo-bundle.json ../_site/app/demo-bundle.json
+
+      - name: Upload Pages artifact
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+
+  deploy:
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    runs-on: ubuntu-latest
+    needs: build
+    steps:
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4

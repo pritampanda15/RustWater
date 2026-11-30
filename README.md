@@ -2,6 +2,7 @@
 
 **High-Performance Binding-Site Hydration Thermodynamics Engine (Open-Source WaterMap / GIST)**
 
+> **Live Website & Interactive 3D Demo:** [pritampanda15.github.io/RustWater](https://pritampanda15.github.io/RustWater/) ([Launch 3D Workbench](https://pritampanda15.github.io/RustWater/app/))  
 > **License:** Academic and Non-Commercial Use Only — see [LICENSE](LICENSE).
 
 RustWater streams raw `.dcd` (CHARMM/NAMD/OpenMM) and `.xtc` (GROMACS XDR compressed) molecular dynamics trajectories directly in parallel Rust, performing **automatic on-the-fly Horn/Kabsch binding-site alignment**, computing 3D voxelized **Inhomogeneous Fluid Solvation Theory (GIST / IFST)** energies and $k$-NN translational & orientational entropies in $\mathbb{R}^3 \times SO(3)/C_2$ with 4-block convergence error bars, clustering **Happy (keep/bridge)** vs. **Unhappy (displace!)** hydration sites, and serving an embedded **interactive 3D WebGL workbench** from a single binary.
