@@ -1,0 +1,43 @@
+RustWater Academic and Non-Commercial Use License
+
+Copyright (c) 2026 RustWater Contributors. All rights reserved.
+
+1. GRANT OF ACADEMIC AND NON-COMMERCIAL LICENSE
+Subject to the terms and conditions of this License, the copyright holders
+hereby grant to any individual, academic institution, government laboratory,
+or non-profit research organization ("Licensee") a worldwide, royalty-free,
+non-exclusive, non-transferable license to use, copy, modify, compile, and
+distribute this software and its documentation ("Software") solely for
+academic, educational, and non-commercial scientific research purposes.
+
+2. RESTRICTIONS ON COMMERCIAL USE
+Commercial use of the Software is strictly prohibited under this License.
+"Commercial use" includes, without limitation:
+  (a) Use of the Software by or on behalf of any for-profit entity, including
+      pharmaceutical, biotechnology, or software companies, in internal
+      research, drug discovery, lead optimization, or production workflows;
+  (b) Redistribution, sublicensing, or incorporation of the Software (in whole
+      or in part, modified or unmodified) into any commercial product, paid
+      service, SaaS platform, or consulting deliverable;
+  (c) Offering hosted or managed services powered by the Software for a fee.
+
+For commercial licensing inquiries, please contact the RustWater authors to
+obtain a separate commercial license agreement.
+
+3. CONDITIONS
+Any permitted redistribution or derivative work for academic or non-commercial
+purposes must:
+  (a) Retain the above copyright notice, this list of conditions, and the
+      disclaimer below in all copies or substantial portions of the Software;
+  (b) Clearly indicate any modifications made to the original Software;
+  (c) Cite RustWater in any scientific publication, preprint, presentation,
+      or thesis that reports results produced using the Software.
+
+4. DISCLAIMER OF WARRANTY
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE, AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES, OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT, OR OTHERWISE, ARISING FROM,
+OUT OF, OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
+THE SOFTWARE.

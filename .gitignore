@@ -1,0 +1,11 @@
+/target
+/web/node_modules
+/examples
+*.xtc
+*.dcd
+*.trr
+*.tpr
+.DS_Store
+*.tsbuildinfo
+rustwater_out/
+rustwater_demo/

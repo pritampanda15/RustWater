@@ -1,0 +1,15 @@
+[package]
+name = "rustwater-core"
+version.workspace = true
+edition.workspace = true
+license-file.workspace = true
+description = "Core GIST / Inhomogeneous Fluid Solvation Theory engine, streaming DCD/XTC readers, and HSA clustering"
+
+[dependencies]
+anyhow.workspace = true
+thiserror.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+rayon.workspace = true
+byteorder.workspace = true
+rand.workspace = true

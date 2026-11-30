@@ -1,0 +1,29 @@
+[package]
+name = "rustwater-cli"
+version.workspace = true
+edition.workspace = true
+license-file.workspace = true
+description = "RustWater CLI and embedded interactive 3D hydration thermodynamics workbench"
+
+[[bin]]
+name = "rustwater"
+path = "src/main.rs"
+
+[dependencies]
+rustwater-core = { path = "../rustwater-core" }
+anyhow.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+clap.workspace = true
+tokio.workspace = true
+axum.workspace = true
+tower-http.workspace = true
+rust-embed.workspace = true
+mime_guess.workspace = true
+indicatif.workspace = true
+colored.workspace = true
+tracing.workspace = true
+tracing-subscriber.workspace = true
+uuid.workspace = true
+chrono.workspace = true
+open.workspace = true
